@@ -193,4 +193,22 @@ I'm always interested in learning, building and collaborating on exciting AI pro
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0F172A,100:020617&height=120&section=footer" width="100%"/>
 
+
+---
+
+## 📊 GitHub Analytics Dashboard
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sailmujawar7-droid&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=Sail%20Mujawar%27s%20Coding%20Activity" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sailmujawar7-droid&theme=github_dark" width="100%" />
+
+</div>
+
+---
 </div>
